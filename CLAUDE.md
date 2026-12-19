@@ -36,6 +36,7 @@ POSTECH 한욱신 교수의 개인 홈페이지 (Academic Pages / Minimal Mistak
 - Accent color: deep navy `#0a2540`, link blue `#1d4ed8`, slate neutral scale.
 - 다크 모드·글래스 상단바·카드 등 최신 디자인 레이어는 `_sass/_modern.scss`(CSS 변수 `--c-*`로 라이트/다크 토큰 관리)와 `assets/js/modern.js`(섹션 카드, 경력 타임라인, PC 칩, "On this page" 목차, 테마 토글)에 있다. JS는 about.md의 `====` 제목(h1) 구조와 `YYYY.M - present, ...` 경력 형식, `Venue: 2026, 2025 (demo)` PC 형식을 읽으므로 그 형식을 유지한다.
 - 홈 상단 하이라이트 카드는 `_data/highlights.yml`에서 관리한다. about.md의 Trustee/General Co-Chair/NAEK 등 항목이 바뀌면 함께 갱신한다.
+- 홈의 "Industry Collaboration"(기업 컨설팅·교육 문의) 섹션은 `_data/industry.yml` + `_includes/industry.html`로 관리하는 웹 전용 섹션이다(CV 동기화 대상 아님). 내용은 cv-full.docx의 논문·특허·산업체 과제에서 뽑았으니, 주요 시스템 논문이나 산업체 과제가 추가되면 함께 갱신한다.
 - 로컬 SCSS 컴파일 점검: `tail -n +3 assets/css/main.scss | npx -y sass --load-path=_sass --no-source-map --stdin -` (Jekyll 빌드 없이 문법만 확인할 때 사용).
 
 ## 배포

@@ -1,0 +1,25 @@
+{% assign ind = site.data.industry %}
+<h1 id="industry-collaboration">Industry Collaboration</h1>
+<div class="industry">
+  <p class="industry__intro">{{ ind.intro }}</p>
+  <div class="industry__areas">
+    {% for a in ind.areas %}
+    <div class="industry__area">
+      <h3>{{ a.title }}</h3>
+      <p class="industry__summary">{{ a.summary }}</p>
+      <ul>
+        {% for it in a.items %}<li>{{ it }}</li>{% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+  <ul class="industry__offers">
+    {% for o in ind.offerings %}
+    <li><strong>{{ o.title }}</strong><span>{{ o.text }}</span></li>
+    {% endfor %}
+  </ul>
+  <div class="industry__cta">
+    <a class="cta-btn" href="mailto:{{ site.author.email }}?subject={{ ind.contact_subject | uri_escape }}"><i class="fas fa-envelope" aria-hidden="true"></i> Contact for consulting or training</a>
+    <span class="industry__email">{{ site.author.email }}</span>
+  </div>
+</div>

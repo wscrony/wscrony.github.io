@@ -183,5 +183,7 @@
       });
     }, { rootMargin: '0px 0px -8% 0px' });
     sections.forEach(function (s) { ro.observe(s.el); });
+    // Safety net: never leave content hidden if the observer does not fire.
+    setTimeout(function () { sections.forEach(function (s) { s.el.classList.add('is-visible'); }); }, 1200);
   }
 })();
