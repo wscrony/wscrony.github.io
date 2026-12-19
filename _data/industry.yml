@@ -1,0 +1,34 @@
+# "Industry Collaboration" section on the home page (_includes/industry.html).
+# Web-only section; facts are drawn from resume/cv-full.docx. Keep in sync when
+# new systems papers, patents or industry projects are added.
+intro: >-
+  My group is actively building systems at the intersection of Database Systems and AI Systems,
+  publishing at SIGMOD, VLDB and ICDE as well as NeurIPS, ICML, ICLR, ACL and EMNLP, and working
+  with industry partners such as SAP on production DBMS problems. I welcome inquiries from
+  companies interested in technical consulting, joint research, or corporate training in these areas.
+areas:
+  - title: "Database Systems"
+    summary: "DBMS engines, query optimization and data infrastructure."
+    items:
+      - "Graph DBMS: TurboLynx, a schemaless graph engine for general-purpose analytics (VLDB 2026)"
+      - "GPU-accelerated relational query execution: Themis (VLDB 2025)"
+      - "Cache replacement in direct-access cloud OLAP (SIGMOD 2027)"
+      - "Learned cardinality estimation and query optimization (SIGMOD 2024, VLDB 2024)"
+      - "Cost-efficient query batching in big data platforms: Batcher (ICDE 2026)"
+      - "Industry projects with SAP HANA on cache management, index tuning and low-cost HTAP (2024 – 2027)"
+  - title: "AI Systems"
+    summary: "LLM-based data systems, retrieval and agents."
+    items:
+      - "LLM-driven semantic query processing: CADENZA (SIGMOD 2027, VLDB 2026 demo)"
+      - "Retrieval-augmented generation and multi-hop QA over text and tables: HELIOS (ACL 2025), SPARTA (ICLR 2026), Hi-Q (NeurIPS 2026), TRACE (EMNLP 2026)"
+      - "Agentic systems: AutoSaddler (NeurIPS 2026), history-aware agentic graph traversal (ICML 2026)"
+      - "Natural language to SQL (US Patent 12,505,098) and vector databases for long-term memory of large AI models"
+      - "Generative AI projects with industry, including financial news analysis and business automation with MCP (2025)"
+offerings:
+  - title: "Technical consulting"
+    text: "DBMS architecture and performance, query optimization, graph and cloud data systems, and LLM/RAG system design."
+  - title: "Corporate training"
+    text: "Courses and workshops for engineering teams, from database internals to building RAG, NL2SQL and agent systems."
+  - title: "Joint research"
+    text: "Industry-sponsored projects and technology transfer from our lab's systems and patents."
+contact_subject: "Consulting / training inquiry"
