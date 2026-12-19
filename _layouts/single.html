@@ -49,6 +49,7 @@ layout: default
           <p>Recommended citation: {{ page.citation }} </p>
         {% endif %}
     
+        {% if page.url == "/" %}{% include home-highlights.html %}{% endif %}
         </header>
       {% endunless %}
 

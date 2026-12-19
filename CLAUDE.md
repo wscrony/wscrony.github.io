@@ -34,6 +34,8 @@ POSTECH 한욱신 교수의 개인 홈페이지 (Academic Pages / Minimal Mistak
 - 메인 스타일은 `_sass/_variables.scss`(폰트·색·간격), `_sass/_base.scss`(타이포), `_sass/_masthead.scss`, `_sass/_sidebar.scss`, `_sass/_page.scss`에서 관리.
 - 폰트는 `_includes/head.html`에서 Google Fonts(Inter + IBM Plex Serif) + Pretendard(한글) 로드.
 - Accent color: deep navy `#0a2540`, link blue `#1d4ed8`, slate neutral scale.
+- 다크 모드·글래스 상단바·카드 등 최신 디자인 레이어는 `_sass/_modern.scss`(CSS 변수 `--c-*`로 라이트/다크 토큰 관리)와 `assets/js/modern.js`(섹션 카드, 경력 타임라인, PC 칩, "On this page" 목차, 테마 토글)에 있다. JS는 about.md의 `====` 제목(h1) 구조와 `YYYY.M - present, ...` 경력 형식, `Venue: 2026, 2025 (demo)` PC 형식을 읽으므로 그 형식을 유지한다.
+- 홈 상단 하이라이트 카드는 `_data/highlights.yml`에서 관리한다. about.md의 Trustee/General Co-Chair/NAEK 등 항목이 바뀌면 함께 갱신한다.
 - 로컬 SCSS 컴파일 점검: `tail -n +3 assets/css/main.scss | npx -y sass --load-path=_sass --no-source-map --stdin -` (Jekyll 빌드 없이 문법만 확인할 때 사용).
 
 ## 배포
