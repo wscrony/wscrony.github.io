@@ -1,0 +1,18 @@
+# Highlight cards shown under "About me" on the home page.
+# Keep in sync with _pages/about.md (see CLAUDE.md).
+- label: "Trustee"
+  title: "VLDB Endowment"
+  meta: "2022 – 2027"
+  url: "https://vldb.org/trustees.html"
+- label: "General Co-Chair"
+  title: "SIGMOD 2028"
+  meta: "Seoul, Korea"
+  url: "https://sigmod.org/"
+- label: "General Co-Chair"
+  title: "VLDB 2031"
+  meta: "Jeju, Korea"
+  url: "https://vldb.org/"
+- label: "Member"
+  title: "NAEK"
+  meta: "National Academy of Engineering of Korea"
+  url: "https://www.naek.or.kr/eng/main/main.do"

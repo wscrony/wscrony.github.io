@@ -1,0 +1,13 @@
+{% if site.data.highlights %}
+<ul class="hl-cards" aria-label="Highlights">
+  {% for h in site.data.highlights %}
+  <li class="hl-card">
+    <a class="hl-card__link" href="{{ h.url }}">
+      <span class="hl-card__label">{{ h.label }}</span>
+      <span class="hl-card__title">{{ h.title }}</span>
+      <span class="hl-card__meta">{{ h.meta }}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
